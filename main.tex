@@ -1,0 +1,822 @@
+\documentclass[UTF8,a4paper,12pt]{ctexart}
+
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{array,tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usepackage{lastpage}
+\usepackage{xurl}
+\usepackage[colorlinks=true, linkcolor=black, urlcolor=black]{hyperref}
+
+\geometry{
+  left=2.2cm,
+  right=2.2cm,
+  top=1.8cm,
+  bottom=1.8cm
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\zihao{-5}第~\thepage~页~~共~\pageref{LastPage}~页}
+
+\newcommand{\blank}[1][3cm]{\underline{\hspace{#1}}}
+\newcommand{\fillblank}[2]{\underline{\makebox[#1][c]{#2}}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}}
+
+\begin{document}
+
+\thispagestyle{empty}
+
+\begin{center}
+    {\heiti\zihao{3} 说明}
+\end{center}
+
+\vspace{2em}
+
+本资料由 Fishplate 整理制作。原始内容参考了一份2022年期中考的影印版的试卷，由衷的感谢提供试卷的同学。本人对试卷内容进行了重新排版、整理和校对，修改了一些原试卷的错误。此外，也尽量还原原卷题目形式，但鉴于\LaTeX{}和Word文档排版方式的差异，只能做到尽量还原，请各位见谅。
+
+\vspace{1em}
+
+需要说明的是，本文档中的参考答案由 ChatGPT 5.5 生成，限于精力，本人目前无法逐题仔细核查。因此答案仅供复习参考，不保证完全正确。如发现题目或答案存在问题，欢迎自行修改、校对和完善。
+
+\vspace{1em}
+
+本试卷开源至 GitHub：\url{https://github.com/Pandamonic/CUC_2023-2024_DSP_Midterm_Exam}，供同学们自由学习、复习和二次整理使用。如果发现有错误也欢迎大家在这里改正。
+
+\vspace{2em}
+
+\begin{center}
+
+{\heiti{祝大家复习顺利，考试取得好成绩!}}
+
+\vspace{1em}
+
+{\heiti btw重要的事情说三遍：}
+
+\vspace{1em}
+
+{\heiti 本资料是免费的，如果你是花钱买到的，说明你被坑了！！}
+
+{\heiti 本资料是免费的，如果你是花钱买到的，说明你被坑了！！}
+
+{\heiti 本资料是免费的，如果你是花钱买到的，说明你被坑了！！}
+
+\end{center}
+
+\vfill
+
+\begin{center}
+Fishplate\\
+\today
+\end{center}
+
+\newpage
+
+\begin{center}
+    {\heiti\zihao{4} 中国传媒大学}\\[0.8em]
+    {\heiti\zihao{3} \fillblank{1cm}{2023}—\fillblank{1cm}{2024} 学年第\fillblank{1.1cm}{2}学期期中考试试卷}
+\end{center}
+
+\vspace{1.8em}
+
+\begin{tabular}{@{}p{0.51\textwidth}p{0.43\textwidth}@{}}
+考试科目：\fillblank{3.8cm}{数字信号处理}
+&
+课程编号：\fillblank{3.8cm}{211030096}
+\\[1.1em]
+考试班级：\fillblank{3.8cm}{22级信通学院各专业}
+&
+考试方式：\fillblank{3.0cm}{闭卷}
+\\[-0.2em]
+&
+\end{tabular}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{|C{1.8cm}|C{1.2cm}|C{1.2cm}|C{1.2cm}|C{1.2cm}|C{1.2cm}|C{1.2cm}|C{1.8cm}|}
+\hline
+题目 & 一 & 二 & 三 & 四 & 五 & 六 & 总分 \\
+\hline
+得分 &  &  &  &  &  &  &  \\
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{2.8em}
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{1.0cm}
+\begin{center}
+{\heiti 一、填空题（每空 1 分，共 14 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=1.25em]
+
+\item 周期正弦序列
+$
+x(n)=\cos\left(\dfrac{3}{5}\pi n-\dfrac{\pi}{8}\right)
+$
+的数字频率
+$
+\omega=\blank[1.5cm]
+$
+，周期为
+\blank[1.5cm]
+。
+
+\item 离散线性时不变系统的频率响应
+$
+H(e^{j\omega})
+$
+是周期函数，其周期为
+\blank[1.5cm]
+。
+
+\item 有限长序列 $x(n)$ 的 $N$ 点离散傅里叶变换 $X(k)$ 与 $x(n)$ 的频谱
+$
+X(e^{j\omega})
+$
+的关系是
+\blank[8cm]
+。
+
+\item 用 DFT 对连续时间信号进行谱分析可能引起的三种误差现象是
+\blank[2cm]、
+\blank[2cm]
+和
+\blank[2cm]
+。
+
+\item 序列 $x(n)$ 的长度为 $5$（$0\leq n\leq 4$），其 $5$ 点 DFT 为 $X(k)$。
+若
+$
+x(n)=x((-n))_5R_5(n)
+$
+，则
+$
+X_1(k)= \{0,1+4j,2+3j,\blank[1.5cm],\blank[1.5cm]\}
+$
+。
+
+\item 抽取器是否为时不变系统？
+\blank[1.5cm]
+（填“是”或“否”）。
+
+\item 计算 $256$ 点的按时间抽取的基 $2$-FFT，需要
+\blank[1.5cm]
+级蝶形运算，在每一级有
+\blank[1.5cm]
+个蝶形，需要
+\blank[1.5cm]
+次复数乘法，
+\blank[1.5cm]
+次复数加法。
+
+\end{enumerate}
+
+\vspace{2.4em}
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{1.0cm}
+\begin{center}
+{\heiti 二、单选题（每题 2 分，共 8 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=1.8em]
+
+\item 下列单位冲激响应所代表的线性时不变系统中因果稳定的是（\qquad）。
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.42\textwidth}p{0.42\textwidth}@{}}
+A. $h(n)=u(n)$
+&
+B. $h(n)=u(n+1)$
+\\[0.8em]
+C. $h(n)=R_5(n)$
+&
+D. $h(n)=R_5(n+1)$
+\end{tabular}
+
+\item 若序列的长度为 $M$，要能够由其频域抽样信号 $X(k)$ 恢复原序列，而\\
+不发生时域混叠现象，则频域抽样信号点数 $N$ 需满足的条件是（\qquad）。
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}@{}}
+A. $N\geq M$
+&
+B. $N\leq M$
+&
+C. $N\leq 2M$
+&
+D. $N\geq 2M$
+\end{tabular}
+
+\item 关于信号频谱的说法错误的是（\qquad）。
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.92\textwidth}@{}}
+A. 连续时间周期信号的频谱是离散非周期的\\[0.5em]
+B. 连续时间非周期信号的频谱是连续非周期的\\[0.5em]
+C. 周期序列的频谱是连续非周期的\\[0.5em]
+D. 非周期序列的频谱是连续周期的
+\end{tabular}
+
+\item 图 1 所示系统中，信号 $x(n)$ 的最高频率为 $0.4\pi$，为避免抽取过程的频谱混叠，低通滤波器 $H(z)$ 的阻带截止频率应取（\qquad）。
+
+\vspace{1em}
+
+\[
+x(n)\ \longrightarrow\
+\fbox{\makebox[1.8cm][c]{$H(z)$}}\
+\longrightarrow\
+\fbox{\makebox[1.4cm][c]{$\downarrow 3$}}\
+\longrightarrow\ y(n)
+\]
+
+\begin{center}
+图 1
+\end{center}
+
+\vspace{0.5em}
+\begin{tabular}{@{}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}@{}}
+A. $\dfrac{2\pi}{3}$
+&
+B. $\dfrac{\pi}{3}$
+&
+C. $\dfrac{\pi}{2}$
+&
+D. $\dfrac{\pi}{4}$
+\end{tabular}
+
+\end{enumerate}
+
+\newpage
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{0.2cm}
+\begin{center}
+{\heiti 三、简答题（共 16 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=1.2em]
+
+\item （6 分）设序列 $x(n)$ 的长度为 $125$（$0\leq n\leq 124$），序列 $h(n)$ 的长度为 $118$（$0\leq n\leq 117$），简述采用基- $2$FFT 与 IFFT 求解 $x(n)*h(n)$ 的过程。
+
+\vspace{8.5cm}
+
+\item （10 分）写出用一次 $N$ 点 DFT 计算一个 $2N$ 点实数序列 $x(n)$ 的 DFT\\
+的过程，并写出表达式。
+
+\vspace{11cm}
+
+\end{enumerate}
+
+\newpage
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{0.2cm}
+\begin{center}
+{\heiti 四、计算题（共 38 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=1.6em]
+
+\item （12 分）已知 $x(n)=\{\underline{2},1,0,1,3\}$，其离散时间傅里叶变换为
+$X(e^{j\omega})$，$6$ 点离散傅里叶变换为 $X(k)$，试求：
+
+\vspace{0.6em}
+
+\begin{tabular}{@{}p{0.45\textwidth}p{0.45\textwidth}@{}}
+（1）$X(e^{j0})$；
+&
+（2）$\displaystyle \int_{-\pi}^{\pi}\left|X(e^{j\omega})\right|^2\,d\omega$；
+\\[1.2em]
+（3）$\displaystyle \mathrm{IDTFT}\{ \mathrm{Re}[X(e^{j\omega})]\}$；
+&
+（4）$\displaystyle \mathrm{IDTFT}\{X_e(e^{j\omega})\}$；
+\end{tabular}
+
+\vspace{1.2em}
+
+（5）用 $X(e^{j\omega})$ 表示信号 $y(n)=(-1)^n x(n)$ 的离散时间傅里叶变换
+$Y(e^{j\omega})$；
+
+\vspace{1.2em}
+
+（6）$X(n)$ 的 $6$ 点 DFT。
+
+\vspace{11cm}
+
+\item （8 分）已知 $X(k)$ 为 $8$ 点实序列 $x(n)$ 的 DFT，且已知：
+
+\[
+X(0)=8,\quad X(1)=4+2j,\quad X(2)=-3-3j,\quad
+X(3)=2-j,\quad X(4)=2
+\]
+
+试利用 DFT 的性质计算：
+（1）$x(0)$；
+（2）$x(4)$；
+（3）$\displaystyle \sum_{n=0}^{7}x(n)$。
+
+\vspace{4.5cm}
+
+\newpage
+
+\vspace*{6.8cm}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=3, itemsep=1.6em]
+
+\item （12 分）已知序列
+$
+x(n)=\delta(n)+2\delta(n-1)+\delta(n-2)+3\delta(n-3)
+$
+，其离散时间傅里叶变换为 $X(e^{j\omega})$，$6$ 点离散傅里叶变换为 $X(k)$，试求：
+
+\vspace{0.8em}
+
+（1）$y(n)$ 的 $6$ 点 DFT 为 $Y(k)$，设
+$
+Y(k)=X(k)e^{j\frac{\pi}{3}k}
+$
+，求 $y(n)$。
+
+
+（2）序列 $z(n)$ 的 $6$ 点 DFT 为
+$
+Z(k)=X(k)Y(k)
+$
+，求 $z(n)$。
+
+（3）若有限长序列 $q(n)$ 的三点 DFT 满足
+$
+Q(k)=X(2k)
+$
+，求 $q(n)$。
+
+\end{enumerate}
+
+\newpage
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, start=4, itemsep=1.6em]
+
+\item （6 分）已知连续信号
+$
+x_a(t)=\cos(100\pi t)+\cos(120\pi t)
+$
+，用 DFT 对此信号做频谱分析，要求频率分辨率 $F_0\leq 5\,\mathrm{Hz}$。试求：
+
+（1）信号的最小记录时间；
+（2）时域最大采样间隔；
+（3）在一个记录中的最少采样点数。
+
+\vspace{7.5cm}
+
+\end{enumerate}
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{0.2cm}
+\begin{center}
+{\heiti 五、（14 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em, itemsep=1.6em]
+
+\item 画出基-$2$ 按频率抽取（DIF）的 $4$ 点 FFT 的信号流图。
+
+\vspace{3.2cm}
+
+\item 已知 $4$ 点序列
+$
+x(n)=\{3,-1,1,2\}
+$
+，并用流图计算其 $4$ 点 DFT。
+
+\vspace{3.2cm}
+\newpage
+\item 试计算序列
+\[
+y(n)=
+\begin{cases}
+x\left(\dfrac{n}{2}\right), & n=2l,\\[0.4em]
+0, & n\neq 2l
+\end{cases}
+\qquad （其中\ l=0,1,2,3）
+\]
+的离散傅里叶变换 $Y(e^{j\omega})$。
+
+\vspace{3.0cm}
+
+\item 假设已有计算 $N$ 点 DFT 的 FFT 程序，试给出用此程序计算 $N$ 点 $X(k)$ 的 IFFT 的方法。
+
+\vspace{3.0cm}
+
+\end{enumerate}
+
+\noindent
+\begin{minipage}[t]{0.25\textwidth}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|C{1.5cm}|C{2.3cm}|}
+\hline
+得分 & 评卷人 \\
+\hline
+\rule{0pt}{0.8cm}&  \\
+\hline
+\end{tabular}
+\end{minipage}
+\begin{minipage}[t]{0.72\textwidth}
+\vspace{0.2cm}
+\begin{center}
+{\heiti 六、（10 分）}
+\end{center}
+\end{minipage}
+
+\vspace{1.2em}
+
+已知一个非周期连续时间信号 $x(t)$ 的频谱如图 2 所示，对其进行采样得到离散序列 $x(n)$，采样频率为 $1000\,\mathrm{Hz}$，试解答下列问题：
+
+\vspace{0.8em}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+    % axes
+    \draw[->] (-3.5,0) -- (3.7,0) node[right] {$f(\mathrm{Hz})$};
+    \draw[->] (0,0) -- (0,2.1) node[above] {$X(jf)$};
+
+    % spectrum triangle
+    \draw[thick] (-2,0) -- (0,1.6) -- (2,0);
+
+    % labels
+    \node[below] at (-2,0) {$-300$};
+    \node[below] at (0,0) {$0$};
+    \node[below] at (2,0) {$300$};
+    \node[left] at (0,1.6) {$1$};
+
+    % ticks
+    \draw (-2,0.05) -- (-2,-0.05);
+    \draw (2,0.05) -- (2,-0.05);
+    \draw (-0.05,1.6) -- (0.05,1.6);
+\end{tikzpicture}
+
+图 2
+\end{center}
+
+
+\begin{enumerate}[label=（\arabic*）, leftmargin=2.5em]
+
+\item 画出序列 $x(n)$ 的频谱 $X(e^{j\omega})$ 的图；
+\item 通过抽样率转换使 $x(n)$ 的频谱恰好充满整个 $-\pi$ 到 $\pi$ 的范围，写出插值因子和抽取因子，以及抽样率转换后的采样频率；
+\item 如果对 $x(t)$ 以 $1000\,\mathrm{Hz}$ 的采样频率进行等间隔采样，采样 $500$ 点组成信号 $x_1(n)$，对 $x_1(n)$ 做 $512$ 点 DFT 得 $X_1(k)$，则其中 $k=64$ 点所对应原连续信号频谱多少 $\mathrm{Hz}$？此时的频谱分辨率是多少 $\mathrm{Hz}$
+\end{enumerate}
+
+\newpage
+
+\vspace*{22cm}
+
+\end{enumerate}
+
+\newpage
+
+\begin{center}
+{\heiti\zihao{3} 参考答案}
+\end{center}
+
+\vspace{1em}
+
+\section*{一、填空题}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+\item $\omega=\dfrac{3\pi}{5}$，周期为 $10$。
+\item 周期为 $2\pi$。
+\item $X(k)=X(e^{j\omega})\big|_{\omega=\frac{2\pi}{N}k},\quad k=0,1,\cdots,N-1$。
+
+或
+
+$X(k)$是对$X(e^{jw})$在$[0,2\pi)$上做N点等间隔采样。
+\item 混叠失真、频谱泄露、栅栏效应。
+\item $2-3j,\ 1-4j$。
+\item 否。
+\item $8$；$128$；$1024$；$2048$。
+\end{enumerate}
+
+\section*{二、单选题}
+
+\[
+1.\ C \qquad 2.\ A \qquad 3.\ C \qquad 4.\ B
+\]
+
+\section*{三、简答题}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+
+\item 线性卷积结果长度为
+\[
+L=125+118-1=242.
+\]
+为了采用基-$2$ FFT，可取
+\[
+N=256.
+\]
+将 $x(n)$ 和 $h(n)$ 都补零到 $256$ 点，分别作 $256$ 点 FFT，得到 $X(k)$ 和 $H(k)$。然后逐点相乘：
+\[
+Y(k)=X(k)H(k).
+\]
+最后对 $Y(k)$ 作 $256$ 点 IFFT，得到 $y(n)$，其中前 $242$ 点即为线性卷积 $x(n)*h(n)$ 的结果。
+
+\item 设 $2N$ 点实序列为 $x(n)$，构造一个 $N$ 点复序列
+\[
+y(n)=x(2n)+j x(2n+1),\quad n=0,1,\cdots,N-1.
+\]
+对 $y(n)$ 作一次 $N$ 点 DFT，得到 $Y(k)$。令
+\[
+A(k)=\frac{1}{2}\left[Y(k)+Y^*((N-k)_N)\right],
+\]
+\[
+B(k)=\frac{1}{2j}\left[Y(k)-Y^*((N-k)_N)\right].
+\]
+则原 $2N$ 点实序列的 DFT 为
+\[
+X(k)=A((k)_N)+W_{2N}^{k}B((k)_N),
+\quad k=0,1,\cdots,2N-1.
+\]
+
+\end{enumerate}
+
+\section*{四、计算题}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+
+\item 已知 $x(n)=\{\underline{2},1,0,1,3\}$。
+
+\[
+X(e^{j0})=\sum_n x(n)=7.
+\]
+
+由 Parseval 定理：
+\[
+\int_{-\pi}^{\pi}|X(e^{j\omega})|^2\,d\omega
+=2\pi\sum_n |x(n)|^2
+=2\pi(4+1+0+1+9)=30\pi.
+\]
+
+\[
+\mathrm{IDTFT}\{\mathrm{Re}[X(e^{j\omega})]\}
+=\frac{1}{2}[x(n)+x^*(-n)].
+\]
+
+\[
+Y(e^{j\omega})=X(e^{j(\omega-\pi)}).
+\]
+
+若对 $X(n)$ 再作 $6$ 点 DFT，则由 DFT 对偶性：
+\[
+\mathrm{DFT}\{X(n)\}=6x((-k)_6)
+=\{12,0,18,6,0,6\}.
+\]
+
+\item 由实序列 DFT 的共轭对称性：
+\[
+X(5)=2+j,\quad X(6)=-3+3j,\quad X(7)=4-2j.
+\]
+
+\[
+x(0)=\frac{1}{8}\sum_{k=0}^{7}X(k)=2.
+\]
+
+\[
+x(4)=\frac{1}{8}\sum_{k=0}^{7}X(k)(-1)^k=-1.
+\]
+
+\[
+\sum_{n=0}^{7}x(n)=X(0)=8.
+\]
+
+\item 已知
+\[
+x(n)=\{1,2,1,3,0,0\}.
+\]
+
+因为
+\[
+Y(k)=X(k)e^{j\frac{\pi}{3}k},
+\]
+所以
+\[
+y(n)=x((n+1)_6)=\{2,1,3,0,0,1\}.
+\]
+
+又因为
+\[
+Z(k)=X(k)Y(k),
+\]
+所以 $z(n)$ 为 $x(n)$ 与 $y(n)$ 的 $6$ 点循环卷积：
+\[
+z(n)=\{4,6,10,13,6,10\}.
+\]
+
+若
+\[
+Q(k)=X(2k),
+\]
+则
+\[
+q(n)=\{4,2,1\}.
+\]
+
+\item 连续信号为
+\[
+x_a(t)=\cos(100\pi t)+\cos(120\pi t).
+\]
+对应频率分别为 $50\,\mathrm{Hz}$ 和 $60\,\mathrm{Hz}$。
+
+频率分辨率要求
+\[
+F_0\leq 5\,\mathrm{Hz},
+\]
+因此最小记录时间为
+\[
+T\geq \frac{1}{F_0}=0.2\,\mathrm{s}.
+\]
+
+最高频率为 $60\,\mathrm{Hz}$，由采样定理：
+\[
+f_s\geq 120\,\mathrm{Hz},
+\]
+所以时域最大采样间隔为
+\[
+T_s\leq \frac{1}{120}\,\mathrm{s}.
+\]
+
+一个记录中的最少采样点数为
+\[
+N\geq \frac{T}{T_s}=0.2\times 120=24.
+\]
+若要求采用基-$2$ FFT，则可取 $N=32$。
+
+\end{enumerate}
+
+\section*{五、计算题}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+
+\item 标准 $4$ 点基-$2$ 按频率抽取 DIF-FFT 流图：第一层先作蝶形分解，第二层分别作两个 $2$ 点 DFT，中间旋转因子为 $W_4^0$ 和 $W_4^1$。
+
+\item 已知
+\[
+x(n)=\{3,-1,1,2\}.
+\]
+其 $4$ 点 DFT 为
+\[
+X(k)=\{5,\ 2+3j,\ 3,\ 2-3j\}.
+\]
+
+\item 该序列为对 $x(n)$ 作 $2$ 倍插零，因此
+\[
+Y(e^{j\omega})=X(e^{j2\omega}).
+\]
+
+\item 利用 FFT 计算 IFFT，可用共轭法：
+\[
+x(n)=\frac{1}{N}\left[\mathrm{FFT}\{X^*(k)\}\right]^*.
+\]
+即先对输入频域序列取共轭，调用一次 FFT，再对结果取共轭并除以 $N$。
+
+\end{enumerate}
+
+\section*{六、计算题}
+
+\begin{enumerate}[label=\arabic*., leftmargin=2em]
+
+\item 采样频率为
+\[
+f_s=1000\,\mathrm{Hz}.
+\]
+连续频率 $f$ 与数字频率 $\omega$ 的关系为
+\[
+\omega=2\pi\frac{f}{f_s}.
+\]
+因此 $300\,\mathrm{Hz}$ 对应
+\[
+\omega=2\pi\frac{300}{1000}=\frac{3\pi}{5}.
+\]
+所以 $X(e^{j\omega})$ 在 $[-\frac{3\pi}{5},\frac{3\pi}{5}]$ 内为三角形频谱，并以 $2\pi$ 为周期延拓。
+
+\item 要使频谱恰好充满 $-\pi$ 到 $\pi$，新的采样频率应为
+\[
+f_s'=2\times 300=600\,\mathrm{Hz}.
+\]
+因此抽样率转换比例为
+\[
+\frac{f_s'}{f_s}=\frac{600}{1000}=\frac{3}{5}.
+\]
+可取插值因子
+\[
+I=3,
+\]
+抽取因子
+\[
+D=5.
+\]
+
+\item $512$ 点 DFT 中第 $k=64$ 点对应的频率为
+\[
+f_k=\frac{k f_s}{N}
+=\frac{64\times 1000}{512}
+=125\,\mathrm{Hz}.
+\]
+
+采样 $500$ 点，记录时间为
+\[
+T=\frac{500}{1000}=0.5\,\mathrm{s}.
+\]
+因此实际频谱分辨率为
+\[
+\Delta f=\frac{1}{T}=2\,\mathrm{Hz}.
+\]
+
+若只按 $512$ 点 DFT 的谱线间隔计算，则
+\[
+\frac{1000}{512}\approx 1.953\,\mathrm{Hz}.
+\]
+
+\end{enumerate}
+
+\end{document}
+
+
